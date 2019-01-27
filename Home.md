@@ -6,3 +6,10 @@ Instead of that, we provide an easy way to access what you want.
 - response: it contains response related codes make generating responses easier
 - fairing: call back before `Request` & before `Response` help you record something
 - cookie: cookie builder for response
+
+### Operations
+
+```
+$ make docs
+# generating new content for the official document(if have, makefile would trace files is up to date or not)
+```
